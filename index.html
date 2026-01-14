@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Plantilla web responsive, moderna y lista para personalizar."
+    />
+    <title>Mi Sitio Web</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Asegúrate de que la ruta a tu CSS es correcta -->
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header class="contenedor-header">
+      <a href="#inicio" class="logo">RF ESTUDIO</a>
+
+      <!-- Menú de navegación principal -->
+      <nav id="menu" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!-- Botón de Hamburguesa (HTML Corregido) -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir o cerrar menú"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <section id="inicio" class="hero">
+      <div class="escenario-zoom">
+        <img
+          src="img/img-Parallax/Foto1.jpeg"
+          alt="Foto 1"
+          class="layer img-tl"
+        />
+        <img
+          src="img/img-Parallax/Foto2.jpeg"
+          alt="Foto 2"
+          class="layer img-tc"
+        />
+        <img
+          src="img/img-Parallax/Foto3.jpeg"
+          alt="Foto 3"
+          class="layer img-tr"
+        />
+        <img
+          src="img/img-Parallax/Foto4.jpeg"
+          alt="Foto 4"
+          class="layer img-bl"
+        />
+        <img
+          src="img/img-Parallax/Foto5.jpeg"
+          alt="Foto 5"
+          class="layer img-bc"
+        />
+        <img
+          src="img/img-Parallax/Foto6.jpeg"
+          alt="Foto 6"
+          class="layer img-br"
+        />
+        <img
+          src="img/img-Parallax/Foto7.jpeg"
+          alt="Foto 7"
+          class="layer img-extra7"
+        />
+        <img
+          src="img/img-Parallax/Foto8.jpeg"
+          alt="Foto 8"
+          class="layer img-extra8"
+        />
+      </div>
+
+      <div id="intro-overlay"></div>
+
+      <div class="hero-content">
+        <div class="text-mask">
+          <h2>RINCÓN</h2>
+        </div>
+
+        <div class="text-mask">
+          <h1>FOTOGRÁFICO</h1>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>|</span>
+        <p>Desliza hacia abajo</p>
+      </div>
+    </section>
+
+    <section id="servicios" class="contenedor animar">
+      <div class="card">
+        <h2>Servicio 1</h2>
+        <p>Descripción breve de este servicio.</p>
+      </div>
+      <div class="card">
+        <h2>Servicio 2</h2>
+        <p>Descripción breve de este servicio.</p>
+      </div>
+      <div class="card">
+        <h2>Servicio 3</h2>
+        <p>Descripción breve de este servicio.</p>
+      </div>
+    </section>
+
+    <section id="contacto" class="formulario animar">
+      <h2>Contáctame</h2>
+      <form>
+        <input type="text" placeholder="Tu nombre" required />
+        <input type="email" placeholder="Tu correo" required />
+        <textarea placeholder="Escribe tu mensaje"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <div class="footer-contenedor">
+        <div class="footer-logo">MiLogo</div>
+        <div class="footer-enlaces">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="footer-redes">
+          <!-- URLs de ejemplo, reemplázalas por las tuyas -->
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+              alt="Facebook"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/733/733558.png"
+              alt="Instagram"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+              alt="Twitter"
+          /></a>
+        </div>
+      </div>
+      <p class="footer-copy">
+        © 2025 - Mi Sitio Web | Todos los derechos reservados
+      </p>
+    </footer>
+
+    <!-- Asegúrate de que la ruta a tu JS es correcta -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
